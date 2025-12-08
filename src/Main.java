@@ -14,7 +14,7 @@ public class Main {
         int suchwert = scanner.nextInt();
 
         SortedRandomList neu = new SortedRandomList();
-        ArrayList<Integer> liste = neu.listeErzeugen(groesse);
+        ArrayList<Integer> liste = neu.listeErzeugen(groesse, suchwert);
 
         // Start der linearen Suche
         SearchSpeedTest.SearchResult linear = SearchSpeedTest.linearSearch(liste, suchwert);
